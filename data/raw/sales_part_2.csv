@@ -1,0 +1,20 @@
+order_id,date,product,quantity,unit_price,city
+S1019,2025-01-22,Water Bottle,4,18.50,Denver
+S1020,2025-02-26,Notebook Set,9,7.50,Denver
+S1021,2025-03-27,Wireless Mouse,5,24.99,Seattle
+S1022,2025-04-26,Water Bottle,5,18.50,Denver
+S1023,2025-05-28,Desk Lamp,3,39.00,Austin
+S1024,2025-06-29,Notebook Set,13,7.50,Denver
+S1025,2025-07-29,Wireless Mouse,4,24.99,Chicago
+S1026,2025-08-30,Water Bottle,10,18.50,Denver
+S1027,2025-09-30,Desk Lamp,3,39.00,Seattle
+S1028,2025-10-05,Notebook Set,15,7.50,Austin
+S1029,2025-10-19,Wireless Mouse,8,24.99,Denver
+S1030,2025-11-08,Water Bottle,11,18.50,Chicago
+S1031,2025-11-22,Desk Lamp,5,39.00,Denver
+S1032,2025-12-03,Notebook Set,16,7.50,Seattle
+S1033,2025-12-17,Wireless Mouse,9,24.99,Austin
+S1034,2025-10-25,Water Bottle,,18.50,Denver
+S1035,2025-11-14,,4,39.00,Chicago
+S1036,not-a-date,Desk Lamp,2,39.00,Austin
+S1037,2025-12-27,Desk Lamp,3,39.00,
